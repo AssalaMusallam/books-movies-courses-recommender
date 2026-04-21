@@ -1,0 +1,774 @@
+Top Recommendations for Alice (First round)
+
+Books:
+Harry Potter and the Sorcerer's Stone ,Rating: 4.9
+(J.K. Rowling, Fantasy, https://www.goodreads.com/book/show/42844155-harry-potter-and-the-philosopher-s-stone?ref=nav_sb_ss_1_8)
+
+The Alchemist ,Rating: 4.7
+(Paulo Coelho, Fiction, https://www.goodreads.com/book/show/18144590-the-alchemist?ref=nav_sb_ss_1_8)
+
+The Hobbit ,Rating: 4.6
+(J.R.R. Tolkien, Fantasy, https://www.goodreads.com/book/show/17157681-the-hobbit-part-one?ref=nav_sb_ss_2_8)
+
+Mean: 4.73, Median: 4.70, Variance: 0.02, Diversity: 2
+
+Movies:
+Inception ,Rating: 4.8
+(Christopher Nolan, Sci-Fi, Leonardo DiCaprio, 148 mins, https://www.imdb.com/title/tt1375666/)
+
+Titanic ,Rating: 4.7
+(James Cameron, Romance, Leonardo DiCaprio, 195 mins, https://www.imdb.com/title/tt0120338/)
+
+The Godfather ,Rating: 4.9
+(Francis Ford Coppola, Crime, Marlon Brando, 175 mins, https://www.imdb.com/title/tt0068646/)
+
+Mean: 4.80, Median: 4.80, Variance: 0.01, Diversity: 3
+
+Courses:
+Java Basics ,Rating: 4.5
+(John Smith, 10h, Beginner)
+
+Machine Learning ,Rating: 4.9
+(James Wilson, 20h, Advanced)
+
+Data Science ,Rating: 4.8
+(Sarah Johnson, 18h, Advanced)
+
+Mean: 4.73, Median: 4.80, Variance: 0.03, Diversity: 2
+
+Next Recommendations for Alice (Second round)
+
+Books:
+1984 ,Rating: 4.9
+(George Orwell, Dystopian, https://www.goodreads.com/book/show/61439040-1984?ref=nav_sb_ss_1_4)
+
+To Kill a Mockingbird ,Rating: 4.8
+(Harper Lee, Classic, https://www.goodreads.com/book/show/56916837-to-kill-a-mockingbird?ref=nav_sb_ss_1_12)
+
+Effective Java ,Rating: 4.8
+(Joshua Bloch, Programming, https://www.goodreads.com/book/show/34927404-effective-java?ref=nav_sb_ss_1_14)
+
+Mean: 4.83, Median: 4.80, Variance: 0.00, Diversity: 3
+
+Movies:
+The Dark Knight ,Rating: 4.9
+(Christopher Nolan, Action, Christian Bale, 152 mins, https://www.imdb.com/title/tt0468569/)
+
+The Shawshank Redemption ,Rating: 4.9
+(Frank Darabont, Drama, Tim Robbins, 142 mins, https://www.imdb.com/title/tt0111161/)
+
+The Matrix ,Rating: 4.8
+(Lana Wachowski, Sci-Fi, Keanu Reeves, 136 mins, https://www.imdb.com/title/tt0133093/)
+
+Mean: 4.87, Median: 4.90, Variance: 0.00, Diversity: 3
+
+Courses:
+Advanced Python ,Rating: 4.7
+(Jane Doe, 15h, Advanced)
+
+Android Development ,Rating: 4.7
+(William Anderson, 16h, Intermediate)
+
+Web Development ,Rating: 4.6
+(Michael Brown, 12h, Intermediate)
+
+Mean: 4.67, Median: 4.70, Variance: 0.00, Diversity: 2
+
+------------------------------------
+
+Top Recommendations for Bob (First round)
+
+Books:
+1984 ,Rating: 4.9
+(George Orwell, Dystopian, https://www.goodreads.com/book/show/61439040-1984?ref=nav_sb_ss_1_4)
+
+Harry Potter and the Sorcerer's Stone ,Rating: 4.9
+(J.K. Rowling, Fantasy, https://www.goodreads.com/book/show/42844155-harry-potter-and-the-philosopher-s-stone?ref=nav_sb_ss_1_8)
+
+To Kill a Mockingbird ,Rating: 4.8
+(Harper Lee, Classic, https://www.goodreads.com/book/show/56916837-to-kill-a-mockingbird?ref=nav_sb_ss_1_12)
+
+Mean: 4.87, Median: 4.90, Variance: 0.00, Diversity: 3
+
+Movies:
+The Dark Knight ,Rating: 4.9
+(Christopher Nolan, Action, Christian Bale, 152 mins, https://www.imdb.com/title/tt0468569/)
+
+Inception ,Rating: 4.8
+(Christopher Nolan, Sci-Fi, Leonardo DiCaprio, 148 mins, https://www.imdb.com/title/tt1375666/)
+
+The Matrix ,Rating: 4.8
+(Lana Wachowski, Sci-Fi, Keanu Reeves, 136 mins, https://www.imdb.com/title/tt0133093/)
+
+Mean: 4.83, Median: 4.80, Variance: 0.00, Diversity: 2
+
+Courses:
+Web Development ,Rating: 4.6
+(Michael Brown, 12h, Intermediate)
+
+Android Development ,Rating: 4.7
+(William Anderson, 16h, Intermediate)
+
+ReactJS ,Rating: 4.6
+(Linda Moore, 13h, Intermediate)
+
+Mean: 4.63, Median: 4.60, Variance: 0.00, Diversity: 1
+
+Next Recommendations for Bob (Second round)
+
+Books:
+Effective Java ,Rating: 4.8
+(Joshua Bloch, Programming, https://www.goodreads.com/book/show/34927404-effective-java?ref=nav_sb_ss_1_14)
+
+The Alchemist ,Rating: 4.7
+(Paulo Coelho, Fiction, https://www.goodreads.com/book/show/18144590-the-alchemist?ref=nav_sb_ss_1_8)
+
+Clean Code ,Rating: 4.7
+(Robert C. Martin, Programming, https://www.goodreads.com/book/show/3735293-clean-code?ref=nav_sb_ss_1_10)
+
+Mean: 4.73, Median: 4.70, Variance: 0.00, Diversity: 2
+
+Movies:
+Gladiator ,Rating: 4.6
+(Ridley Scott, Action, Russell Crowe, 155 mins, https://www.imdb.com/title/tt0172495/)
+
+Avatar ,Rating: 4.6
+(James Cameron, Sci-Fi, Sam Worthington, 162 mins, https://www.imdb.com/title/tt0499549/)
+
+The Godfather ,Rating: 4.9
+(Francis Ford Coppola, Crime, Marlon Brando, 175 mins, https://www.imdb.com/title/tt0068646/)
+
+Mean: 4.70, Median: 4.60, Variance: 0.02, Diversity: 3
+
+Courses:
+Machine Learning ,Rating: 4.9
+(James Wilson, 20h, Advanced)
+
+Data Science ,Rating: 4.8
+(Sarah Johnson, 18h, Advanced)
+
+Advanced Python ,Rating: 4.7
+(Jane Doe, 15h, Advanced)
+
+Mean: 4.80, Median: 4.80, Variance: 0.01, Diversity: 1
+
+------------------------------------
+
+Top Recommendations for Charlie (First round)
+
+Books:
+Pride and Prejudice ,Rating: 4.5
+(Jane Austen, Romance, https://www.goodreads.com/book/show/129915654-pride-and-prejudice?ref=nav_sb_ss_1_10)
+
+1984 ,Rating: 4.9
+(George Orwell, Dystopian, https://www.goodreads.com/book/show/61439040-1984?ref=nav_sb_ss_1_4)
+
+Harry Potter and the Sorcerer's Stone ,Rating: 4.9
+(J.K. Rowling, Fantasy, https://www.goodreads.com/book/show/42844155-harry-potter-and-the-philosopher-s-stone?ref=nav_sb_ss_1_8)
+
+Mean: 4.77, Median: 4.90, Variance: 0.04, Diversity: 3
+
+Movies:
+Forrest Gump ,Rating: 4.7
+(Robert Zemeckis, Drama, Tom Hanks, 142 mins, https://www.imdb.com/title/tt0109830/)
+
+The Shawshank Redemption ,Rating: 4.9
+(Frank Darabont, Drama, Tim Robbins, 142 mins, https://www.imdb.com/title/tt0111161/)
+
+Titanic ,Rating: 4.7
+(James Cameron, Romance, Leonardo DiCaprio, 195 mins, https://www.imdb.com/title/tt0120338/)
+
+Mean: 4.77, Median: 4.70, Variance: 0.01, Diversity: 2
+
+Courses:
+Advanced Python ,Rating: 4.7
+(Jane Doe, 15h, Advanced)
+
+Machine Learning ,Rating: 4.9
+(James Wilson, 20h, Advanced)
+
+Data Science ,Rating: 4.8
+(Sarah Johnson, 18h, Advanced)
+
+Mean: 4.80, Median: 4.80, Variance: 0.01, Diversity: 1
+
+Next Recommendations for Charlie (Second round)
+
+Books:
+To Kill a Mockingbird ,Rating: 4.8
+(Harper Lee, Classic, https://www.goodreads.com/book/show/56916837-to-kill-a-mockingbird?ref=nav_sb_ss_1_12)
+
+Effective Java ,Rating: 4.8
+(Joshua Bloch, Programming, https://www.goodreads.com/book/show/34927404-effective-java?ref=nav_sb_ss_1_14)
+
+The Alchemist ,Rating: 4.7
+(Paulo Coelho, Fiction, https://www.goodreads.com/book/show/18144590-the-alchemist?ref=nav_sb_ss_1_8)
+
+Mean: 4.77, Median: 4.80, Variance: 0.00, Diversity: 3
+
+Movies:
+The Godfather ,Rating: 4.9
+(Francis Ford Coppola, Crime, Marlon Brando, 175 mins, https://www.imdb.com/title/tt0068646/)
+
+The Dark Knight ,Rating: 4.9
+(Christopher Nolan, Action, Christian Bale, 152 mins, https://www.imdb.com/title/tt0468569/)
+
+Inception ,Rating: 4.8
+(Christopher Nolan, Sci-Fi, Leonardo DiCaprio, 148 mins, https://www.imdb.com/title/tt1375666/)
+
+Mean: 4.87, Median: 4.90, Variance: 0.00, Diversity: 3
+
+Courses:
+Cloud Computing ,Rating: 4.5
+(Patricia Thomas, 17h, Advanced)
+
+Android Development ,Rating: 4.7
+(William Anderson, 16h, Intermediate)
+
+Web Development ,Rating: 4.6
+(Michael Brown, 12h, Intermediate)
+
+Mean: 4.60, Median: 4.60, Variance: 0.01, Diversity: 2
+
+------------------------------------
+
+Top Recommendations for Diana (First round)
+
+Books:
+1984 ,Rating: 4.9
+(George Orwell, Dystopian, https://www.goodreads.com/book/show/61439040-1984?ref=nav_sb_ss_1_4)
+
+Harry Potter and the Sorcerer's Stone ,Rating: 4.9
+(J.K. Rowling, Fantasy, https://www.goodreads.com/book/show/42844155-harry-potter-and-the-philosopher-s-stone?ref=nav_sb_ss_1_8)
+
+To Kill a Mockingbird ,Rating: 4.8
+(Harper Lee, Classic, https://www.goodreads.com/book/show/56916837-to-kill-a-mockingbird?ref=nav_sb_ss_1_12)
+
+Mean: 4.87, Median: 4.90, Variance: 0.00, Diversity: 3
+
+Movies:
+The Godfather ,Rating: 4.9
+(Francis Ford Coppola, Crime, Marlon Brando, 175 mins, https://www.imdb.com/title/tt0068646/)
+
+The Dark Knight ,Rating: 4.9
+(Christopher Nolan, Action, Christian Bale, 152 mins, https://www.imdb.com/title/tt0468569/)
+
+The Shawshank Redemption ,Rating: 4.9
+(Frank Darabont, Drama, Tim Robbins, 142 mins, https://www.imdb.com/title/tt0111161/)
+
+Mean: 4.90, Median: 4.90, Variance: 0.00, Diversity: 3
+
+Courses:
+Databases ,Rating: 4.4
+(Robert Taylor, 11h, Beginner)
+
+Java Basics ,Rating: 4.5
+(John Smith, 10h, Beginner)
+
+Machine Learning ,Rating: 4.9
+(James Wilson, 20h, Advanced)
+
+Mean: 4.60, Median: 4.50, Variance: 0.05, Diversity: 2
+
+Next Recommendations for Diana (Second round)
+
+Books:
+Effective Java ,Rating: 4.8
+(Joshua Bloch, Programming, https://www.goodreads.com/book/show/34927404-effective-java?ref=nav_sb_ss_1_14)
+
+The Alchemist ,Rating: 4.7
+(Paulo Coelho, Fiction, https://www.goodreads.com/book/show/18144590-the-alchemist?ref=nav_sb_ss_1_8)
+
+Clean Code ,Rating: 4.7
+(Robert C. Martin, Programming, https://www.goodreads.com/book/show/3735293-clean-code?ref=nav_sb_ss_1_10)
+
+Mean: 4.73, Median: 4.70, Variance: 0.00, Diversity: 2
+
+Movies:
+Inception ,Rating: 4.8
+(Christopher Nolan, Sci-Fi, Leonardo DiCaprio, 148 mins, https://www.imdb.com/title/tt1375666/)
+
+The Matrix ,Rating: 4.8
+(Lana Wachowski, Sci-Fi, Keanu Reeves, 136 mins, https://www.imdb.com/title/tt0133093/)
+
+Forrest Gump ,Rating: 4.7
+(Robert Zemeckis, Drama, Tom Hanks, 142 mins, https://www.imdb.com/title/tt0109830/)
+
+Mean: 4.77, Median: 4.80, Variance: 0.00, Diversity: 2
+
+Courses:
+Data Science ,Rating: 4.8
+(Sarah Johnson, 18h, Advanced)
+
+Advanced Python ,Rating: 4.7
+(Jane Doe, 15h, Advanced)
+
+Android Development ,Rating: 4.7
+(William Anderson, 16h, Intermediate)
+
+Mean: 4.73, Median: 4.70, Variance: 0.00, Diversity: 2
+
+------------------------------------
+
+Top Recommendations for Ethan (First round)
+
+Books:
+The Hobbit ,Rating: 4.6
+(J.R.R. Tolkien, Fantasy, https://www.goodreads.com/book/show/17157681-the-hobbit-part-one?ref=nav_sb_ss_2_8)
+
+Harry Potter and the Sorcerer's Stone ,Rating: 4.9
+(J.K. Rowling, Fantasy, https://www.goodreads.com/book/show/42844155-harry-potter-and-the-philosopher-s-stone?ref=nav_sb_ss_1_8)
+
+1984 ,Rating: 4.9
+(George Orwell, Dystopian, https://www.goodreads.com/book/show/61439040-1984?ref=nav_sb_ss_1_4)
+
+Mean: 4.80, Median: 4.90, Variance: 0.02, Diversity: 2
+
+Movies:
+Jurassic Park ,Rating: 4.5
+(Steven Spielberg, Adventure, Sam Neill, 127 mins, https://www.imdb.com/title/tt0107290/)
+
+Avatar ,Rating: 4.6
+(James Cameron, Sci-Fi, Sam Worthington, 162 mins, https://www.imdb.com/title/tt0499549/)
+
+The Godfather ,Rating: 4.9
+(Francis Ford Coppola, Crime, Marlon Brando, 175 mins, https://www.imdb.com/title/tt0068646/)
+
+Mean: 4.67, Median: 4.60, Variance: 0.03, Diversity: 3
+
+Courses:
+ReactJS ,Rating: 4.6
+(Linda Moore, 13h, Intermediate)
+
+Android Development ,Rating: 4.7
+(William Anderson, 16h, Intermediate)
+
+Web Development ,Rating: 4.6
+(Michael Brown, 12h, Intermediate)
+
+Mean: 4.63, Median: 4.60, Variance: 0.00, Diversity: 1
+
+Next Recommendations for Ethan (Second round)
+
+Books:
+To Kill a Mockingbird ,Rating: 4.8
+(Harper Lee, Classic, https://www.goodreads.com/book/show/56916837-to-kill-a-mockingbird?ref=nav_sb_ss_1_12)
+
+Effective Java ,Rating: 4.8
+(Joshua Bloch, Programming, https://www.goodreads.com/book/show/34927404-effective-java?ref=nav_sb_ss_1_14)
+
+The Alchemist ,Rating: 4.7
+(Paulo Coelho, Fiction, https://www.goodreads.com/book/show/18144590-the-alchemist?ref=nav_sb_ss_1_8)
+
+Mean: 4.77, Median: 4.80, Variance: 0.00, Diversity: 3
+
+Movies:
+The Dark Knight ,Rating: 4.9
+(Christopher Nolan, Action, Christian Bale, 152 mins, https://www.imdb.com/title/tt0468569/)
+
+The Shawshank Redemption ,Rating: 4.9
+(Frank Darabont, Drama, Tim Robbins, 142 mins, https://www.imdb.com/title/tt0111161/)
+
+Inception ,Rating: 4.8
+(Christopher Nolan, Sci-Fi, Leonardo DiCaprio, 148 mins, https://www.imdb.com/title/tt1375666/)
+
+Mean: 4.87, Median: 4.90, Variance: 0.00, Diversity: 3
+
+Courses:
+Algorithms ,Rating: 4.5
+(Emily Davis, 14h, Intermediate)
+
+Machine Learning ,Rating: 4.9
+(James Wilson, 20h, Advanced)
+
+Data Science ,Rating: 4.8
+(Sarah Johnson, 18h, Advanced)
+
+Mean: 4.73, Median: 4.80, Variance: 0.03, Diversity: 2
+
+------------------------------------
+
+Top Recommendations for Fiona (First round)
+
+Books:
+1984 ,Rating: 4.9
+(George Orwell, Dystopian, https://www.goodreads.com/book/show/61439040-1984?ref=nav_sb_ss_1_4)
+
+To Kill a Mockingbird ,Rating: 4.8
+(Harper Lee, Classic, https://www.goodreads.com/book/show/56916837-to-kill-a-mockingbird?ref=nav_sb_ss_1_12)
+
+Harry Potter and the Sorcerer's Stone ,Rating: 4.9
+(J.K. Rowling, Fantasy, https://www.goodreads.com/book/show/42844155-harry-potter-and-the-philosopher-s-stone?ref=nav_sb_ss_1_8)
+
+Mean: 4.87, Median: 4.90, Variance: 0.00, Diversity: 3
+
+Movies:
+The Shawshank Redemption ,Rating: 4.9
+(Frank Darabont, Drama, Tim Robbins, 142 mins, https://www.imdb.com/title/tt0111161/)
+
+The Godfather ,Rating: 4.9
+(Francis Ford Coppola, Crime, Marlon Brando, 175 mins, https://www.imdb.com/title/tt0068646/)
+
+The Dark Knight ,Rating: 4.9
+(Christopher Nolan, Action, Christian Bale, 152 mins, https://www.imdb.com/title/tt0468569/)
+
+Mean: 4.90, Median: 4.90, Variance: 0.00, Diversity: 3
+
+Courses:
+Data Science ,Rating: 4.8
+(Sarah Johnson, 18h, Advanced)
+
+Machine Learning ,Rating: 4.9
+(James Wilson, 20h, Advanced)
+
+Advanced Python ,Rating: 4.7
+(Jane Doe, 15h, Advanced)
+
+Mean: 4.80, Median: 4.80, Variance: 0.01, Diversity: 1
+
+Next Recommendations for Fiona (Second round)
+
+Books:
+Effective Java ,Rating: 4.8
+(Joshua Bloch, Programming, https://www.goodreads.com/book/show/34927404-effective-java?ref=nav_sb_ss_1_14)
+
+The Alchemist ,Rating: 4.7
+(Paulo Coelho, Fiction, https://www.goodreads.com/book/show/18144590-the-alchemist?ref=nav_sb_ss_1_8)
+
+Clean Code ,Rating: 4.7
+(Robert C. Martin, Programming, https://www.goodreads.com/book/show/3735293-clean-code?ref=nav_sb_ss_1_10)
+
+Mean: 4.73, Median: 4.70, Variance: 0.00, Diversity: 2
+
+Movies:
+Inception ,Rating: 4.8
+(Christopher Nolan, Sci-Fi, Leonardo DiCaprio, 148 mins, https://www.imdb.com/title/tt1375666/)
+
+The Matrix ,Rating: 4.8
+(Lana Wachowski, Sci-Fi, Keanu Reeves, 136 mins, https://www.imdb.com/title/tt0133093/)
+
+Forrest Gump ,Rating: 4.7
+(Robert Zemeckis, Drama, Tom Hanks, 142 mins, https://www.imdb.com/title/tt0109830/)
+
+Mean: 4.77, Median: 4.80, Variance: 0.00, Diversity: 2
+
+Courses:
+Android Development ,Rating: 4.7
+(William Anderson, 16h, Intermediate)
+
+Web Development ,Rating: 4.6
+(Michael Brown, 12h, Intermediate)
+
+ReactJS ,Rating: 4.6
+(Linda Moore, 13h, Intermediate)
+
+Mean: 4.63, Median: 4.60, Variance: 0.00, Diversity: 1
+
+------------------------------------
+
+Top Recommendations for George (First round)
+
+Books:
+Pride and Prejudice ,Rating: 4.5
+(Jane Austen, Romance, https://www.goodreads.com/book/show/129915654-pride-and-prejudice?ref=nav_sb_ss_1_10)
+
+To Kill a Mockingbird ,Rating: 4.8
+(Harper Lee, Classic, https://www.goodreads.com/book/show/56916837-to-kill-a-mockingbird?ref=nav_sb_ss_1_12)
+
+1984 ,Rating: 4.9
+(George Orwell, Dystopian, https://www.goodreads.com/book/show/61439040-1984?ref=nav_sb_ss_1_4)
+
+Mean: 4.73, Median: 4.80, Variance: 0.03, Diversity: 3
+
+Movies:
+Titanic ,Rating: 4.7
+(James Cameron, Romance, Leonardo DiCaprio, 195 mins, https://www.imdb.com/title/tt0120338/)
+
+The Shawshank Redemption ,Rating: 4.9
+(Frank Darabont, Drama, Tim Robbins, 142 mins, https://www.imdb.com/title/tt0111161/)
+
+Forrest Gump ,Rating: 4.7
+(Robert Zemeckis, Drama, Tom Hanks, 142 mins, https://www.imdb.com/title/tt0109830/)
+
+Mean: 4.77, Median: 4.70, Variance: 0.01, Diversity: 2
+
+Courses:
+Java Basics ,Rating: 4.5
+(John Smith, 10h, Beginner)
+
+Databases ,Rating: 4.4
+(Robert Taylor, 11h, Beginner)
+
+Android Development ,Rating: 4.7
+(William Anderson, 16h, Intermediate)
+
+Mean: 4.53, Median: 4.50, Variance: 0.02, Diversity: 2
+
+Next Recommendations for George (Second round)
+
+Books:
+Harry Potter and the Sorcerer's Stone ,Rating: 4.9
+(J.K. Rowling, Fantasy, https://www.goodreads.com/book/show/42844155-harry-potter-and-the-philosopher-s-stone?ref=nav_sb_ss_1_8)
+
+Effective Java ,Rating: 4.8
+(Joshua Bloch, Programming, https://www.goodreads.com/book/show/34927404-effective-java?ref=nav_sb_ss_1_14)
+
+The Alchemist ,Rating: 4.7
+(Paulo Coelho, Fiction, https://www.goodreads.com/book/show/18144590-the-alchemist?ref=nav_sb_ss_1_8)
+
+Mean: 4.80, Median: 4.80, Variance: 0.01, Diversity: 3
+
+Movies:
+Inception ,Rating: 4.8
+(Christopher Nolan, Sci-Fi, Leonardo DiCaprio, 148 mins, https://www.imdb.com/title/tt1375666/)
+
+The Godfather ,Rating: 4.9
+(Francis Ford Coppola, Crime, Marlon Brando, 175 mins, https://www.imdb.com/title/tt0068646/)
+
+The Dark Knight ,Rating: 4.9
+(Christopher Nolan, Action, Christian Bale, 152 mins, https://www.imdb.com/title/tt0468569/)
+
+Mean: 4.87, Median: 4.90, Variance: 0.00, Diversity: 3
+
+Courses:
+Machine Learning ,Rating: 4.9
+(James Wilson, 20h, Advanced)
+
+Data Science ,Rating: 4.8
+(Sarah Johnson, 18h, Advanced)
+
+Advanced Python ,Rating: 4.7
+(Jane Doe, 15h, Advanced)
+
+Mean: 4.80, Median: 4.80, Variance: 0.01, Diversity: 1
+
+------------------------------------
+
+Top Recommendations for Hannah (First round)
+
+Books:
+1984 ,Rating: 4.9
+(George Orwell, Dystopian, https://www.goodreads.com/book/show/61439040-1984?ref=nav_sb_ss_1_4)
+
+Harry Potter and the Sorcerer's Stone ,Rating: 4.9
+(J.K. Rowling, Fantasy, https://www.goodreads.com/book/show/42844155-harry-potter-and-the-philosopher-s-stone?ref=nav_sb_ss_1_8)
+
+To Kill a Mockingbird ,Rating: 4.8
+(Harper Lee, Classic, https://www.goodreads.com/book/show/56916837-to-kill-a-mockingbird?ref=nav_sb_ss_1_12)
+
+Mean: 4.87, Median: 4.90, Variance: 0.00, Diversity: 3
+
+Movies:
+The Matrix ,Rating: 4.8
+(Lana Wachowski, Sci-Fi, Keanu Reeves, 136 mins, https://www.imdb.com/title/tt0133093/)
+
+The Dark Knight ,Rating: 4.9
+(Christopher Nolan, Action, Christian Bale, 152 mins, https://www.imdb.com/title/tt0468569/)
+
+Inception ,Rating: 4.8
+(Christopher Nolan, Sci-Fi, Leonardo DiCaprio, 148 mins, https://www.imdb.com/title/tt1375666/)
+
+Mean: 4.83, Median: 4.80, Variance: 0.00, Diversity: 2
+
+Courses:
+Android Development ,Rating: 4.7
+(William Anderson, 16h, Intermediate)
+
+Machine Learning ,Rating: 4.9
+(James Wilson, 20h, Advanced)
+
+Data Science ,Rating: 4.8
+(Sarah Johnson, 18h, Advanced)
+
+Mean: 4.80, Median: 4.80, Variance: 0.01, Diversity: 2
+
+Next Recommendations for Hannah (Second round)
+
+Books:
+Effective Java ,Rating: 4.8
+(Joshua Bloch, Programming, https://www.goodreads.com/book/show/34927404-effective-java?ref=nav_sb_ss_1_14)
+
+The Alchemist ,Rating: 4.7
+(Paulo Coelho, Fiction, https://www.goodreads.com/book/show/18144590-the-alchemist?ref=nav_sb_ss_1_8)
+
+Clean Code ,Rating: 4.7
+(Robert C. Martin, Programming, https://www.goodreads.com/book/show/3735293-clean-code?ref=nav_sb_ss_1_10)
+
+Mean: 4.73, Median: 4.70, Variance: 0.00, Diversity: 2
+
+Movies:
+The Godfather ,Rating: 4.9
+(Francis Ford Coppola, Crime, Marlon Brando, 175 mins, https://www.imdb.com/title/tt0068646/)
+
+The Shawshank Redemption ,Rating: 4.9
+(Frank Darabont, Drama, Tim Robbins, 142 mins, https://www.imdb.com/title/tt0111161/)
+
+Forrest Gump ,Rating: 4.7
+(Robert Zemeckis, Drama, Tom Hanks, 142 mins, https://www.imdb.com/title/tt0109830/)
+
+Mean: 4.83, Median: 4.90, Variance: 0.01, Diversity: 2
+
+Courses:
+Advanced Python ,Rating: 4.7
+(Jane Doe, 15h, Advanced)
+
+Mean: 4.70, Median: 4.70, Variance: 0.00, Diversity: 1
+
+------------------------------------
+
+Top Recommendations for Ian (First round)
+
+Books:
+The Great Gatsby ,Rating: 4.4
+(F. Scott Fitzgerald, Classic, https://www.goodreads.com/book/show/41733839-the-great-gatsby?ref=nav_sb_ss_1_9)
+
+To Kill a Mockingbird ,Rating: 4.8
+(Harper Lee, Classic, https://www.goodreads.com/book/show/56916837-to-kill-a-mockingbird?ref=nav_sb_ss_1_12)
+
+1984 ,Rating: 4.9
+(George Orwell, Dystopian, https://www.goodreads.com/book/show/61439040-1984?ref=nav_sb_ss_1_4)
+
+Mean: 4.70, Median: 4.80, Variance: 0.05, Diversity: 2
+
+Movies:
+Jurassic Park ,Rating: 4.5
+(Steven Spielberg, Adventure, Sam Neill, 127 mins, https://www.imdb.com/title/tt0107290/)
+
+The Godfather ,Rating: 4.9
+(Francis Ford Coppola, Crime, Marlon Brando, 175 mins, https://www.imdb.com/title/tt0068646/)
+
+The Dark Knight ,Rating: 4.9
+(Christopher Nolan, Action, Christian Bale, 152 mins, https://www.imdb.com/title/tt0468569/)
+
+Mean: 4.77, Median: 4.90, Variance: 0.04, Diversity: 3
+
+Courses:
+Cloud Computing ,Rating: 4.5
+(Patricia Thomas, 17h, Advanced)
+
+Machine Learning ,Rating: 4.9
+(James Wilson, 20h, Advanced)
+
+Data Science ,Rating: 4.8
+(Sarah Johnson, 18h, Advanced)
+
+Mean: 4.73, Median: 4.80, Variance: 0.03, Diversity: 1
+
+Next Recommendations for Ian (Second round)
+
+Books:
+Harry Potter and the Sorcerer's Stone ,Rating: 4.9
+(J.K. Rowling, Fantasy, https://www.goodreads.com/book/show/42844155-harry-potter-and-the-philosopher-s-stone?ref=nav_sb_ss_1_8)
+
+Effective Java ,Rating: 4.8
+(Joshua Bloch, Programming, https://www.goodreads.com/book/show/34927404-effective-java?ref=nav_sb_ss_1_14)
+
+The Alchemist ,Rating: 4.7
+(Paulo Coelho, Fiction, https://www.goodreads.com/book/show/18144590-the-alchemist?ref=nav_sb_ss_1_8)
+
+Mean: 4.80, Median: 4.80, Variance: 0.01, Diversity: 3
+
+Movies:
+The Shawshank Redemption ,Rating: 4.9
+(Frank Darabont, Drama, Tim Robbins, 142 mins, https://www.imdb.com/title/tt0111161/)
+
+Inception ,Rating: 4.8
+(Christopher Nolan, Sci-Fi, Leonardo DiCaprio, 148 mins, https://www.imdb.com/title/tt1375666/)
+
+The Matrix ,Rating: 4.8
+(Lana Wachowski, Sci-Fi, Keanu Reeves, 136 mins, https://www.imdb.com/title/tt0133093/)
+
+Mean: 4.83, Median: 4.80, Variance: 0.00, Diversity: 2
+
+Courses:
+Advanced Python ,Rating: 4.7
+(Jane Doe, 15h, Advanced)
+
+Android Development ,Rating: 4.7
+(William Anderson, 16h, Intermediate)
+
+Web Development ,Rating: 4.6
+(Michael Brown, 12h, Intermediate)
+
+Mean: 4.67, Median: 4.70, Variance: 0.00, Diversity: 2
+
+------------------------------------
+
+Top Recommendations for Julia (First round)
+
+Books:
+Harry Potter and the Sorcerer's Stone ,Rating: 4.9
+(J.K. Rowling, Fantasy, https://www.goodreads.com/book/show/42844155-harry-potter-and-the-philosopher-s-stone?ref=nav_sb_ss_1_8)
+
+The Hobbit ,Rating: 4.6
+(J.R.R. Tolkien, Fantasy, https://www.goodreads.com/book/show/17157681-the-hobbit-part-one?ref=nav_sb_ss_2_8)
+
+1984 ,Rating: 4.9
+(George Orwell, Dystopian, https://www.goodreads.com/book/show/61439040-1984?ref=nav_sb_ss_1_4)
+
+Mean: 4.80, Median: 4.90, Variance: 0.02, Diversity: 2
+
+Movies:
+Inception ,Rating: 4.8
+(Christopher Nolan, Sci-Fi, Leonardo DiCaprio, 148 mins, https://www.imdb.com/title/tt1375666/)
+
+Titanic ,Rating: 4.7
+(James Cameron, Romance, Leonardo DiCaprio, 195 mins, https://www.imdb.com/title/tt0120338/)
+
+The Godfather ,Rating: 4.9
+(Francis Ford Coppola, Crime, Marlon Brando, 175 mins, https://www.imdb.com/title/tt0068646/)
+
+Mean: 4.80, Median: 4.80, Variance: 0.01, Diversity: 3
+
+Courses:
+Android Development ,Rating: 4.7
+(William Anderson, 16h, Intermediate)
+
+Web Development ,Rating: 4.6
+(Michael Brown, 12h, Intermediate)
+
+ReactJS ,Rating: 4.6
+(Linda Moore, 13h, Intermediate)
+
+Mean: 4.63, Median: 4.60, Variance: 0.00, Diversity: 1
+
+Next Recommendations for Julia (Second round)
+
+Books:
+To Kill a Mockingbird ,Rating: 4.8
+(Harper Lee, Classic, https://www.goodreads.com/book/show/56916837-to-kill-a-mockingbird?ref=nav_sb_ss_1_12)
+
+Effective Java ,Rating: 4.8
+(Joshua Bloch, Programming, https://www.goodreads.com/book/show/34927404-effective-java?ref=nav_sb_ss_1_14)
+
+The Alchemist ,Rating: 4.7
+(Paulo Coelho, Fiction, https://www.goodreads.com/book/show/18144590-the-alchemist?ref=nav_sb_ss_1_8)
+
+Mean: 4.77, Median: 4.80, Variance: 0.00, Diversity: 3
+
+Movies:
+The Dark Knight ,Rating: 4.9
+(Christopher Nolan, Action, Christian Bale, 152 mins, https://www.imdb.com/title/tt0468569/)
+
+The Shawshank Redemption ,Rating: 4.9
+(Frank Darabont, Drama, Tim Robbins, 142 mins, https://www.imdb.com/title/tt0111161/)
+
+The Matrix ,Rating: 4.8
+(Lana Wachowski, Sci-Fi, Keanu Reeves, 136 mins, https://www.imdb.com/title/tt0133093/)
+
+Mean: 4.87, Median: 4.90, Variance: 0.00, Diversity: 3
+
+Courses:
+Algorithms ,Rating: 4.5
+(Emily Davis, 14h, Intermediate)
+
+Machine Learning ,Rating: 4.9
+(James Wilson, 20h, Advanced)
+
+Data Science ,Rating: 4.8
+(Sarah Johnson, 18h, Advanced)
+
+Mean: 4.73, Median: 4.80, Variance: 0.03, Diversity: 2
+
+------------------------------------
+

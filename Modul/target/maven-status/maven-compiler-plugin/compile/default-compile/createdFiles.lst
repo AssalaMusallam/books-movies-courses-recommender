@@ -1,0 +1,12 @@
+Recommender\Recommendations.class
+items\Movie.class
+items\Item.class
+items\Book.class
+Statistics\Statistics.class
+Utils\RecommendationsWriter.class
+items\Course.class
+Statistics\StatisticsCollector.class
+Recommender\Recommender.class
+Utils\CSVReader.class
+items\User.class
+Statistics\StatisticsCollector$Accumulator.class
